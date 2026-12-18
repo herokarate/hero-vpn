@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- مسارات FileProvider: مجلد تنزيلات التحديث في كاش التطبيق
+     (ليقرأه مثبّت النظام) ومجلد صادرات البروفايلات (للمشاركة
+     باختيار المستخدم). لا شيء آخر يُشارك. -->
+<paths>
+    <cache-path
+        name="updates"
+        path="updates/" />
+    <cache-path
+        name="exports"
+        path="exports/" />
+</paths>
