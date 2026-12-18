@@ -1,0 +1,33 @@
+# أسرار — لا تُرفع أبداً إلى GitHub
+*.jks
+*.keystore
+keystore.properties
+*.p12
+*.pem
+*.key
+.env
+.env.*
+
+# مخرجات بناء
+.gradle/
+.kotlin/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.apks
+*.idsig
+
+# مكتبات native كبيرة تُنزَّل بسكربت scripts/fetch-native-libs.sh
+# (مثبّتة الإصدار ومتحقق من بصمتها SHA-256 — انظر docs/NATIVE.md)
+app/libs/libXray-*.aar
+app/libs/hev-socks5-tunnel-*.aar
+
+# بيئة المطوّر
+local.properties
+.idea/
+*.iml
+.DS_Store
