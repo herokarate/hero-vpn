@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="hero_navy_deep">#050B1A</color>
+    <color name="hero_navy">#0A1A33</color>
+    <color name="hero_navy_mid">#10294D</color>
+    <color name="hero_sky">#38BDF8</color>
+    <color name="hero_gold">#F5C451</color>
+    <color name="hero_black">#000000</color>
+</resources>
